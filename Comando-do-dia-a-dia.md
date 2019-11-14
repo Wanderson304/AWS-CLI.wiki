@@ -1,7 +1,28 @@
 
-**Comando do dia a dia**
+**Comandos do Dia a Dia**
+
+**Configurando uma instância Windows**
+
+**Obs:**<br>
+
+         Os comandos a seguir devem ser executados no Prompt de Comando da instância.<br>
+         Os dados em colchetes devem ser alterados para seu contexto atual.
+         Os traços (--) não faz parte dos comandos
+
 
 **EC2**
+
+Exibir baldes do S3 <br>
+-- aws s3 ls <br>
+
+Cópia um arquivo para um balde do S3 <br>
+-- aws s3 cp [Nome do arquivo] [Nome do balde]
+
+
+
+
+
+
 
 
 
