@@ -22,7 +22,7 @@
 -- ssh [name_user@ip] -i [key_pair_name] <br>
 
 - Remover uma pasta ou arquivo [Forçado] <br>
--- sudo rm -rf [Nome do arquivo ou pastas] <br>
+-- sudo rm -rf [Nome_do_arquivo_ou_pastas] <br>
 
 - Extrair um arquivo zip [Saiba mais](https://sempreupdate.com.br/descompactar-arquivos-zip-rar-tar-gz-bz2-tar-bz2-no-linux/)<br> 
 -- sudo unzip [arquivo zipado] 
