@@ -24,6 +24,10 @@
 - Remover uma pasta ou arquivo [Forçado] <br>
 -- sudo rm -rf [Nome do arquivo ou pastas] <br>
 
+- Extrair um arquivo zip 
+-- sudo unzip [arquivo zipado] <br>
+
+
 
 
 
