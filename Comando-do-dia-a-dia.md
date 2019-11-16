@@ -18,7 +18,7 @@
 - Cópia um arquivo para um balde do S3 <br>
 -- aws s3 cp [Caminho_do_arquivo] [Novo_caminho_do_arquivo] <br>
 
-- Logar em uma instancia <br>
+- Logar em uma instancia na aws<br>
 -- ssh [name_user@ip] -i [key_pair_name] <br>
 
 - Remover uma pasta ou arquivo [Forçado] <br>
