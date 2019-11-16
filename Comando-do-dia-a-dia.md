@@ -12,7 +12,7 @@
 
 **EC2**
 
-Exibir baldes do S3 <br>
+Exibir baldes do S3 (Conteúdos) <br>
 -- aws s3 ls <br>
 
 Cópia um arquivo para um balde do S3 <br>
