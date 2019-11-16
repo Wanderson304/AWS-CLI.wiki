@@ -12,14 +12,19 @@
 
 **EC2**
 
-Exibir baldes do S3 (Conteúdos) <br>
+- Exibir baldes do S3 (Conteúdos) <br>
 -- aws s3 ls <br>
 
-Cópia um arquivo para um balde do S3 <br>
+- Cópia um arquivo para um balde do S3 <br>
 -- aws s3 cp [Caminho_do_arquivo] [Novo_caminho_do_arquivo] <br>
 
-Logar em uma instancia <br>
+- Logar em uma instancia <br>
 -- ssh [name_user@ip] -i [key_pair_name] <br>
+
+- Remover uma pasta ou arquivo [Forçado] <br>
+-- sudo rm -rf [Nome do arquivo ou pastas] <br>
+
+
 
 
 
