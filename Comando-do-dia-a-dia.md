@@ -18,6 +18,9 @@ Exibir baldes do S3 <br>
 Cópia um arquivo para um balde do S3 <br>
 -- aws s3 cp [Nome do arquivo] [Nome do balde]
 
+Logar em uma instancia <br>
+-- ssh [name_user@ip] -i [key_pair_name] <br>
+
 
 
 
