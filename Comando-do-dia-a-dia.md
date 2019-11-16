@@ -24,10 +24,10 @@
 - Remover uma pasta ou arquivo [Forçado] <br>
 -- sudo rm -rf [Nome do arquivo ou pastas] <br>
 
-- Extrair um arquivo zip <br> 
+- Extrair um arquivo zip [Saiba mais](https://sempreupdate.com.br/descompactar-arquivos-zip-rar-tar-gz-bz2-tar-bz2-no-linux/)<br> 
 -- sudo unzip [arquivo zipado] 
 
-- Renomear um arquivo <br>
+- Renomear um arquivo  [Saiba mais](https://www.hostinger.com.br/tutoriais/como-renomear-arquivo-linux/)<br>
 -- sudo mv [nome atual] [novo nome] 
 
 
