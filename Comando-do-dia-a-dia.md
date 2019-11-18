@@ -1,8 +1,6 @@
 
 **Comandos do Dia a Dia**
 
-**Configurando uma instância Windows**
-
 **Obs:**<br>
 
          Os comandos a seguir devem ser executados no Prompt de Comando da instância.<br>
