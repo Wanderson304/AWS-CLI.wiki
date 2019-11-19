@@ -31,6 +31,8 @@
 - Passar para usuário root <br>
 -- sudo su <br>
 
+- Ler m arquivo txt <br>
+-- cat [nome_do_arquivo.txt] <br>
 
 
 
