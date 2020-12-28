@@ -1,7 +1,6 @@
 
 **Documentação**
 
-[AWS CLI: Como instalar o CLI da AWS no Windows](https://www.youtube.com/watch?v=TRHVbvyiknE) <br>
 [Doc AWS CLI - GERAL](https://docs.aws.amazon.com/pt_br/cli/latest/userguide/cli-chap-welcome.html) - Geral <br>
 [DOC AWS CLI EC2](https://docs.aws.amazon.com/pt_br/cli/latest/userguide/cli-services-ec2.html) <br>
 [DOC AWS CLI IAM](https://docs.aws.amazon.com/pt_br/cli/latest/userguide/cli-services-iam.html) <br>
@@ -9,6 +8,7 @@
 
 **Formação**
 
+[AWS CLI: Como instalar o CLI da AWS no Windows](https://www.youtube.com/watch?v=TRHVbvyiknE) <br>
 [AWS CLI Básic](https://www.youtube.com/watch?v=N_1y6wvF4iw&list=PLt8D2V5latlE_MVu6wkwbmRSevh4RSRuU) <br>
 [AWS Automation with Shell and Python Scripting by using AWS CLI Commands](https://www.youtube.com/watch?v=qu5HG7BY8FY) <br>
 
@@ -37,10 +37,16 @@
 **AWS CLI VPC**
 
 [AWS CLI Deep Dive: Create a VPC, Subnets, Route Table, Instance with CLI](https://www.youtube.com/watch?v=v2GdoN4vCjY) <br>
-[]() <br>
-[]() <br>
+[AWS CLI: Criando uma VPC com o CLI da AWS](https://www.youtube.com/watch?v=E-eUGHNKIFM) <br>
+[AWS CLI: Criando uma VPC Peering com o CLI da AWS](https://www.youtube.com/watch?v=eSYcgIdiU38) <br>
+[AWS CLI: Como tornar uma subnet pública com o CLI da AWS](https://www.youtube.com/watch?v=kPBvtm_3KPA) <br>
 
+**AWS CLI RDS**
 
+[AWS CLI: Como criar uma instância MySQL no RDS com o CLI da AWS](https://www.youtube.com/watch?v=N_1y6wvF4iw) <br>
+[AWS LAB-2 | Lambda Invoke from AWS CLI for RDS STOP](https://www.youtube.com/watch?v=yBsdkbliRp0) <br>
+[AWS RDS Start-Stop from AWS CLI | Tamil Cloud](https://www.youtube.com/watch?v=WXhgUw6GoJo) <br>
+[]() <br>
 
 
 
